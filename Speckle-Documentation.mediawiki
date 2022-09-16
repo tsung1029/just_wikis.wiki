@@ -1,6 +1,6 @@
 This section configures zpulse laser pulse. One of these sections must exist for all the required zpulses . Note that contrary to what happens in the antenna sections it is not necessary to write a preceding section specifying the number of zpulses to use. The user simply needs to write a zpulse section for every zpulse required. This section accepts the following data: ('''note that the parameters specified are for the electric and magnetic field, not the intensity''') 
 
-* **type**, character(*), default = "box"
+* '''type''', character(*), default = "box"
 * '''iflaunch''', bool, default = .true.
 * '''a0''', real, default = 1.0
 * '''omega0''', real, default = 10.0
